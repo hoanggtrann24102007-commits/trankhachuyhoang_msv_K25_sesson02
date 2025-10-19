@@ -1,0 +1,18 @@
+#include <stdio.h>
+
+int main() {
+    int number = 12345;
+    int result = 0;
+    int digit;
+
+
+    while (number > 0) {
+        digit = number % 10; 
+        result = result * 10 + digit; 
+        number = number / 10;      
+    }
+
+    printf("So dao nguoc = %d\n", result);
+
+    return 0;
+}
